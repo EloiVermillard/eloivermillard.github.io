@@ -85,6 +85,9 @@ h4{font-size:1.08rem;line-height:1.25;margin:1.8rem 0 0;font-weight:650}
 .chart{display:block;width:100%;height:auto;font:15px Hanken,system-ui,sans-serif;fill:var(--ink)}
 .report{margin-top:1rem;font-weight:600}
 .duo2{display:grid;gap:1.4rem}
+.duo2>img{height:11rem;object-fit:cover}
+.duo2 .chart{max-width:25rem;font-size:18px}
+.pair .duo2 figure img{max-width:20rem}
 .scroll{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:1rem;line-height:1.45}
 caption{text-align:left;color:var(--soft);font-size:.92rem;padding-bottom:.6rem}
