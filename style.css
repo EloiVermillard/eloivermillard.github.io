@@ -77,11 +77,6 @@ dialog img{max-width:94vw;max-height:88vh}
 dialog p{color:#fff;margin:.6rem 0 0;display:flex;justify-content:space-between;gap:1rem;max-width:none}
 dialog button{font:inherit;color:#fff;background:none;border:1px solid #fff8;padding:.2rem .8rem;cursor:pointer}
 .sheet{border:1px solid var(--line);width:100%}
-.video{display:block;position:relative;aspect-ratio:16/9;background:#000}
-.video img{width:100%;height:100%;object-fit:cover}
-.video svg{position:absolute;left:1rem;bottom:1rem;width:4rem;fill:var(--ink)}
-.video svg path{fill:#fff}
-.video:hover svg{fill:var(--hot)}
 footer{background:var(--tint)}
 footer .wrap{padding-block:3rem;display:flex;flex-wrap:wrap;gap:1.5rem 4rem;justify-content:space-between;align-items:end}
 footer p{margin:.3rem 0 0}
@@ -101,17 +96,15 @@ caption{text-align:left;color:var(--soft);font-size:.92rem;padding-bottom:.6rem}
 th,td{text-align:left;vertical-align:top;padding:.7rem .9rem .7rem 0;border-bottom:1px solid var(--line)}
 thead th{border-bottom:2px solid var(--ink)}
 .num th+th,.num td{white-space:nowrap;text-align:right;padding:.7rem .2rem .7rem .8rem;font-variant-numeric:tabular-nums}
-.doors.four{grid-template-columns:repeat(4,1fr)}
 .doors h2{font-size:1.3rem;letter-spacing:-.01em}
 .career .pair h2{font-size:1.5rem;letter-spacing:-.015em}
 .also{margin:0;padding-left:1.1rem;max-width:72ch}
 .also li{margin:.5rem 0}
 @media(max-width:760px){
- .doors.four{grid-template-columns:repeat(4,1fr)}
-.doors h2{font-size:1.3rem;letter-spacing:-.01em}
+ .doors h2{font-size:1.3rem;letter-spacing:-.01em}
 .career .pair h2{font-size:1.5rem;letter-spacing:-.015em}
  .chart{font-size:18px}
- .hero,.study .wrap,.pair,.doors,.doors.four{grid-template-columns:1fr}
+ .hero,.study .wrap,.pair,.doors{grid-template-columns:1fr}
  .hero img{aspect-ratio:1;object-position:50% 48%}
  .doors a,.doors a+a{padding:1.3rem 0;border-left:0}
  .doors a+a{border-top:1px solid var(--line)}
