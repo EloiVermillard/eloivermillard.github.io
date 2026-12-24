@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>E-Portfolio – Eloi Vermillard</title>
-  <meta name="description" content="Projects, international mobility, civic engagement and activities.">
+  <meta name="description" content="Projects, international mobility and career plan.">
   <!-- Delete the next line to let search engines list the site -->
   <meta name="robots" content="noindex">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231d1038'/%3E%3Cpath d='M18 4 8 18h7l-1 10 10-14h-7z' fill='%23fbb061'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="style.css?v=826d3f1c">
+  <link rel="stylesheet" href="style.css?v=c479df4b">
 </head>
 <body>
 <header>
@@ -16,7 +16,9 @@
     <a class="name" href="index.html">Eloi Vermillard</a>
     <nav aria-label="Main">
       <a href="index.html">Home</a>
-      <a href="portfolio.html" aria-current="page">E-Portfolio</a>
+      <a href="projects.html">Projects</a>
+      <a href="mobility.html">Mobility &amp; extras</a>
+      <a href="career.html">Career plan</a>
       <a href="cv.html">CV</a>
       <a href="videos.html">Videos</a>
       <a href="https://www.linkedin.com/in/eloivermillard/">LinkedIn</a>
@@ -26,177 +28,17 @@
 <main>
 
 <div class="wrap">
-  <div class="top">
-    <h1>E-Portfolio</h1>
-    <div class="jump"><a href="#engineering">Engineering course</a><a href="#mobility">International mobility</a><a href="#engagement">Sustainability &amp; civic engagement</a><a href="#activities">Sport &amp; other activities</a><a href="#career">Career development</a></div>
+  <div class="top"><h1>E-Portfolio</h1></div>
+  <div class="doors" style="margin-bottom:5rem">
+    <a href="projects.html"><h2>Projects</h2><p>Electric machines, power electronics, mechatronics</p></a>
+    <a href="mobility.html"><h2>Mobility &amp; extras</h2><p>Japan, Vietnam, civic engagement, sport and music</p></a>
+    <a href="career.html"><h2>Career plan</h2><p>My next steps, and the slides in French</p></a>
   </div>
-  <section class="part" id="engineering">
-    <h2>Engineering course</h2>
-    <p class="intro">Design projects and lab work from my electrical engineering course (3EA) at ENSEEIHT, done in teams of two or three. They cover power networks, power electronics, embedded systems and automatic control. The full reports are in French.</p>
-    <h3 class="group">Energy and power electronics</h3>
-    <div class="pair">
-      <div><h3>Power supply for testing high-speed trains</h3>
-        <p class="meta">Team of two · 2026–2027 · PLECS simulation</p>
-        <p>A French test centre for TGV and ICE trains only has a 25 kV, 50 Hz supply, but German and Swiss lines run at 15 kV, 16.66 Hz. Starting from the SNCF specification, we sized and simulated the 1.5 MW converter that turns one into the other.</p>
-        <ul>
-          <li><strong>Output filter</strong> (3.27 mH, 268 µF): current ripple of about 20% and voltage ripple under 5%, as required.</li>
-          <li><strong>Input filter:</strong> a resonant trap at 33 Hz absorbs the power fluctuation of a single-phase load, and a low-pass filter removes the switching harmonics.</li>
-          <li><strong>Full chain</strong> with both transformers and the rectifier: 15.25 kV at 102 A, against a minimum of 13 kV.</li>
-        </ul>
-        <p>We also explained the voltage drop under load. It comes mainly from the rectifier, whose diodes cannot switch instantly because of the transformer’s inductance.</p>
-        <p class="report"><a href="reports/train-power-supply.pdf" aria-label="Read the report: Power supply for testing high-speed trains (PDF, in French)">Read the report (PDF)</a></p></div>
-      <figure><svg class="chart" viewBox="0 0 560 352" role="img" aria-label="Output voltage against output current: from 17.1 kV at 11 A down to 15.25 kV at 102 A, inside the 13 to 17.2 kV limits"><path d="M60 300H543" stroke="#dcd6e6"/><text x="50" y="305" text-anchor="end">12</text><path d="M60 256H543" stroke="#dcd6e6"/><text x="50" y="261" text-anchor="end">13</text><path d="M60 212H543" stroke="#dcd6e6"/><text x="50" y="217" text-anchor="end">14</text><path d="M60 168H543" stroke="#dcd6e6"/><text x="50" y="173" text-anchor="end">15</text><path d="M60 124H543" stroke="#dcd6e6"/><text x="50" y="129" text-anchor="end">16</text><path d="M60 80H543" stroke="#dcd6e6"/><text x="50" y="85" text-anchor="end">17</text><path d="M60 36H543" stroke="#dcd6e6"/><text x="50" y="41" text-anchor="end">18</text><text x="60" y="322" text-anchor="middle">0</text><text x="152" y="322" text-anchor="middle">20</text><text x="244" y="322" text-anchor="middle">40</text><text x="336" y="322" text-anchor="middle">60</text><text x="428" y="322" text-anchor="middle">80</text><text x="520" y="322" text-anchor="middle">100</text><path d="M60 71.2H543" stroke="#c2410c" stroke-width="2" stroke-dasharray="7 5"/><text x="540" y="62.2" text-anchor="end" fill="#c2410c">Upper limit: 17.2 kV</text><path d="M60 256.0H543" stroke="#c2410c" stroke-width="2" stroke-dasharray="7 5"/><text x="540" y="247.0" text-anchor="end" fill="#c2410c">Lower limit: 13 kV</text><path d="M112.5 74.7 L117.1 75.6 L125.9 71.2 L133.2 72.1 L147.0 78.7 L163.7 84.0 L188.8 88.4 L230.1 95.8 L314.3 111.2 L527.6 157.0" fill="none" stroke="#4a1a6b" stroke-width="2.5"/><circle cx="112.5" cy="74.7" r="4.5" fill="#4a1a6b"/><circle cx="117.1" cy="75.6" r="4.5" fill="#4a1a6b"/><circle cx="125.9" cy="71.2" r="4.5" fill="#4a1a6b"/><circle cx="133.2" cy="72.1" r="4.5" fill="#4a1a6b"/><circle cx="147.0" cy="78.7" r="4.5" fill="#4a1a6b"/><circle cx="163.7" cy="84.0" r="4.5" fill="#4a1a6b"/><circle cx="188.8" cy="88.4" r="4.5" fill="#4a1a6b"/><circle cx="230.1" cy="95.8" r="4.5" fill="#4a1a6b"/><circle cx="314.3" cy="111.2" r="4.5" fill="#4a1a6b"/><circle cx="527.6" cy="157.0" r="4.5" fill="#4a1a6b"/><text x="60" y="16">Output voltage (kV rms)</text><text x="543" y="346" text-anchor="end">Output current (A rms)</text></svg><figcaption>Simulated output voltage of the complete supply, for ten loads from 150 to 1,500 Ω.</figcaption></figure>
-    </div>
-    <div class="pair">
-      <div><h3>Electrical network of a 17.5 MWp solar farm</h3>
-        <p class="meta">Team of three · October 2026 · Medium and low voltage</p>
-        <p>Based on a real project in Grand-Brassac (France) with 36,108 solar modules, we designed the electrical network between the inverters and the public 20 kV grid.</p>
-        <ul>
-          <li><strong>Architecture:</strong> eight transformer substations on two branches. This uses less cable, but a fault at the start of a branch stops the whole branch until it is repaired.</li>
-          <li><strong>Medium voltage:</strong> 462 A at the delivery substation and a maximum short-circuit current of 8.66 kA, which led to 630 A switchgear rated for 12.5 kA.</li>
-          <li><strong>Low voltage:</strong> total voltage drop of 1.27 V between inverter and transformer, well below the 1% limit (4 V).</li>
-        </ul>
-        <p>We worked with the documents used in design offices: the NF C 13-200 standard and Schneider Electric catalogues.</p>
-        <p class="report"><a href="reports/solar-farm-network.pdf" aria-label="Read the report: Electrical network of a 17.5 MWp solar farm (PDF, in French)">Read the report (PDF)</a></p></div>
-      <figure><svg class="chart" viewBox="0 0 570 270" role="img" aria-label="Simplified diagram: the public grid feeds a delivery substation, which supplies one branch of five and one branch of three transformer substations"><path d="M124 150H160M280 130H330V60H545M280 170H330V240H440" fill="none" stroke="#c2410c" stroke-width="3"/><rect x="4" y="120" width="120" height="60" fill="#f4f1f8" stroke="#4a1a6b"/><text x="64.0" y="147.0" text-anchor="middle" fill="#1d1038">Public grid</text><text x="64.0" y="166.0" text-anchor="middle" fill="#1d1038">20 kV</text><rect x="160" y="110" width="120" height="80" fill="#1d1038" stroke="#4a1a6b"/><text x="220.0" y="147.0" text-anchor="middle" fill="#fff">Delivery</text><text x="220.0" y="166.0" text-anchor="middle" fill="#fff">substation</text><rect x="345" y="42" width="34" height="36" fill="#fff" stroke="#4a1a6b"/><text x="362.0" y="65.0" text-anchor="middle" fill="#1d1038">1</text><rect x="387" y="42" width="34" height="36" fill="#fff" stroke="#4a1a6b"/><text x="404.0" y="65.0" text-anchor="middle" fill="#1d1038">2</text><rect x="429" y="42" width="34" height="36" fill="#fff" stroke="#4a1a6b"/><text x="446.0" y="65.0" text-anchor="middle" fill="#1d1038">3</text><rect x="471" y="42" width="34" height="36" fill="#fff" stroke="#4a1a6b"/><text x="488.0" y="65.0" text-anchor="middle" fill="#1d1038">4</text><rect x="513" y="42" width="34" height="36" fill="#fff" stroke="#4a1a6b"/><text x="530.0" y="65.0" text-anchor="middle" fill="#1d1038">5</text><rect x="345" y="222" width="34" height="36" fill="#fff" stroke="#4a1a6b"/><text x="362.0" y="245.0" text-anchor="middle" fill="#1d1038">6</text><rect x="387" y="222" width="34" height="36" fill="#fff" stroke="#4a1a6b"/><text x="404.0" y="245.0" text-anchor="middle" fill="#1d1038">7</text><rect x="429" y="222" width="34" height="36" fill="#fff" stroke="#4a1a6b"/><text x="446.0" y="245.0" text-anchor="middle" fill="#1d1038">8</text><text x="345" y="28">Branch of 5 substations</text><text x="345" y="208">Branch of 3 substations</text></svg><figcaption>Simplified diagram of the network. Each transformer substation has seven 330 kVA inverters and one 2,000 kVA transformer, from 400 V to 20 kV.</figcaption></figure>
-    </div>
-    <div class="pair">
-      <div><h3>Current control of a battery charger</h3>
-        <p class="meta">Team of two · PLECS simulation</p>
-        <p>The charger is a buck converter that takes 100 V down to a 48 V battery, switching at 20 kHz. We replaced its switching behaviour with an average model, then used that model to tune a PI controller for a 20 A charging current.</p>
-        <ul>
-          <li>With a bandwidth of 2 kHz, the average model reaches 20 A with no steady-state error and no overshoot.</li>
-          <li>The detailed model tells another story: the duty cycle saturates and the current peaks at 36 A before settling.</li>
-          <li>The delay of the PWM also reduces the phase margin from 84° to 66°, which limits how fast the loop can be.</li>
-        </ul>
-        <p>We concluded that a real charger needs an anti-windup, and a feed-forward of the battery voltage.</p>
-        <p class="report"><a href="reports/battery-charger-control.pdf" aria-label="Read the report: Current control of a battery charger (PDF, in French)">Read the report (PDF)</a></p></div>
-      <figure><img src="img/buck-current.png" width="580" height="612" alt="Current rising to 36 A, dropping to 9 A, then settling at 20 A after about 4 ms" loading="lazy" style="max-width:26rem"><figcaption>Charging current (A) simulated with the detailed model, over 6 ms.</figcaption></figure>
-    </div>
-    <h3 class="group">Embedded systems</h3>
-    <div class="pair">
-      <div><h3>Driving the BoB robot</h3>
-        <p class="meta">Team of two · 2026–2027 · C, Nios II processor on FPGA</p>
-        <p>BoB has four DC motors, three line sensors, three ultrasonic distance sensors and a joystick. We programmed the same behaviour in three ways: follow the joystick or a line on the floor, and stop in front of an obstacle.</p>
-        <p>For the third version, we also designed logic inside the FPGA: a four-state machine that detects each change of a sensor and triggers an interrupt.</p>
-        <p>Our conclusion is to combine two methods: events for safety and the joystick, and a slow timer to notice when the line is lost.</p>
-        <p class="report"><a href="reports/bob-robot.pdf" aria-label="Read the report: Driving the BoB robot (PDF, in French)">Read the report (PDF)</a></p></div>
-      <div><img src="img/bob-robot.jpg" width="900" height="675" alt="The BoB robot seen from above: an electronic board between four wheels" loading="lazy" style="max-width:20rem;margin-bottom:1.4rem;width:100%"><div class="scroll"><table><caption>What we learned from the three versions</caption>
-        <thead><tr><th scope="col">Method</th><th scope="col">Reaction time</th><th scope="col">Main limit</th></tr></thead>
-        <tbody><tr><th scope="row">Polling loop</th><td>One full loop</td><td>One slow task delays everything, even the emergency stop</td></tr>
-        <tr><th scope="row">Timer interrupts</th><td>One timer period</td><td>Needs priorities and protected shared data</td></tr>
-        <tr><th scope="row">Event interrupts</th><td>A few microseconds after the event</td><td>Extra logic in the FPGA, and no reaction if nothing changes</td></tr></tbody></table></div></div>
-    </div>
-    <h3 class="group">Automatic control</h3>
-    <div class="pair">
-      <div><h3>Position control of a motorised throttle</h3>
-        <p class="meta">Team of three · December 2026 · Test bench and oscilloscope</p>
-        <p>In a modern car, the accelerator pedal sends a signal and a small DC motor opens the throttle. We measured how the throttle responds, modelled it (Broïda method: 176 ms time constant, 29 ms delay), then built analogue P, PI and PID controllers.</p>
-        <ul>
-          <li>The proportional controller leaves an error, because of the return spring. The integral action removes it.</li>
-          <li>The derivative action brings little speed here, and makes the command very noisy. We sized a filter to correct this, but did not have time to test it.</li>
-        </ul>
-        <p class="report"><a href="reports/throttle-control.pdf" aria-label="Read the report: Position control of a motorised throttle (PDF, in French)">Read the report (PDF)</a></p></div>
-      <div class="duo2"><figure><img src="img/throttle-position.jpg" width="662" height="330" alt="Oscilloscope screen: the position follows the square setpoint closely" loading="lazy"><figcaption>PID: the position (blue) follows the setpoint (yellow).</figcaption></figure>
-        <figure><img src="img/throttle-command.jpg" width="662" height="330" alt="Oscilloscope screen: the command signal is covered in noise" loading="lazy"><figcaption>The command (blue) is very noisy without a filter.</figcaption></figure></div>
-    </div>
-    <div class="pair">
-      <div><h3>Finding the model of an unknown system</h3>
-        <p class="meta">Team of two · MATLAB and Simulink</p>
-        <p>From a single step response, we applied five identification methods and compared each model with the measurement, using the integral of the squared error (ISE).</p>
-        <p>Strejc’s method is by far the most accurate on a clean signal, but it fails when noise is present, because it relies on a derivative. The area method is less precise but almost insensitive to noise. It is the one we would choose for an unknown signal.</p>
-        <p class="report"><a href="reports/system-identification.pdf" aria-label="Read the report: Finding the model of an unknown system (PDF, in French)">Read the report (PDF)</a></p></div>
-      <div class="scroll"><table class="num"><caption>Error (ISE) of each model: lower is better</caption>
-        <thead><tr><th scope="col">Method</th><th scope="col">Filtered signal</th><th scope="col">Noisy signal</th></tr></thead>
-        <tbody><tr><th scope="row">Strejc</th><td>7</td><td>3,374</td></tr><tr><th scope="row">Areas</th><td>65</td><td>67</td></tr><tr><th scope="row">Sampled response</th><td>68</td><td>not possible</td></tr><tr><th scope="row">Broïda</th><td>117</td><td>76</td></tr><tr><th scope="row">Inflection point</th><td>1,580</td><td>754</td></tr></tbody></table></div>
-    </div>
-    <div class="labs">
-      <div><h3>Position control of a DC motor</h3>
-        <p class="meta">Team of three · December 2026 · Simulink and test bench</p>
-        <p>We compared four controllers (P, PI, PID and nested speed and position loops) under three levels of friction. The nested loops gave the best balance between speed and stability. For the PID, a filter on the setpoint cut the simulated overshoot from 35% to 2%.</p>
-        <p class="report"><a href="reports/dc-motor-control.pdf" aria-label="Read the report: Position control of a DC motor (PDF, in French)">Read the report (PDF)</a></p></div>
-      <div><h3>PID or two nested PI loops?</h3>
-        <p class="meta">Team of three · December 2026 · Simulink</p>
-        <p>Both meet the specification, with a response time of about 0.55 s for 0.6 s allowed. We then tested disturbances, a 50% change in the system’s parameters and a limited command, and added an anti-windup. Anticipating the disturbance clearly helped the PID, but not the nested loops.</p>
-        <p class="report"><a href="reports/control-structures.pdf" aria-label="Read the report: PID or two nested PI loops? (PDF, in French)">Read the report (PDF)</a></p></div>
-      <div><h3>Digital control</h3>
-        <p class="meta">Team of three · December 2026 · MATLAB and Simulink</p>
-        <p>With a 10 ms sampling period, we calculated the highest stable gain (50) and confirmed it by simulation: stable at 49, unstable at 52. We then designed digital PI controllers, including one that reaches its target in a single sample.</p>
-        <p class="report"><a href="reports/digital-control.pdf" aria-label="Read the report: Digital control (PDF, in French)">Read the report (PDF)</a></p></div>
-    </div>
-    <p class="also"><strong>Also at ENSEEIHT:</strong> building and testing a 45 W buck converter (soldering, MOSFET control, efficiency measurement), and sizing synchronous, asynchronous and DC machines.</p>
-    <h3 class="group" id="tipe">Before ENSEEIHT</h3>
-    <div class="pair">
-      <div><h3>How to keep a solar panel cool (TIPE)</h3>
-        <p>Solar panels lose efficiency as they heat up. I compared three identical panels, one on the ground, one slightly raised and one ventilated, and confirmed that <strong>efficiency decreases as temperature rises</strong>. I then modelled in Python how the height above the roof and the wind speed change the panel’s temperature.</p></div>
-      <div class="duo"><img src="img/panels.jpg" width="1200" height="470" alt="Three solar panels on a wooden board: one flat, one slightly raised, one raised above fans" loading="lazy" style="object-position:20% 50%"><img src="img/model.jpg" width="840" height="514" alt="Graph of panel temperature against height in metres and wind speed in metres per second" loading="lazy" style="object-fit:contain"></div>
-    </div>
-  </section>
-  <section class="part" id="mobility">
-    <h2>International mobility</h2>
-    <div class="pair">
-      <h3>Language immersion program in Yokohama</h3>
-      <div><p style="margin:0">In July and August 2026, I took part in a language study trip to Japan, organized by the Intercultural Society For The Arts. This non-profit association collaborates with French engineering schools, including École Polytechnique and ENSEEIHT, to offer students the opportunity to improve their Japanese through full immersion.</p>
-        <p>The program combined language courses with a practical internship in the hospitality sector, allowing me to apply my skills in a real professional and cultural environment.</p></div>
-    </div>
-    <div class="gallery">
-    <button type="button" data-cap="Path through red torii gates"><img src="img/japan-torii.jpg" width="1200" height="1600" alt="Path through red torii gates" loading="lazy"></button>
-    <button type="button" data-cap="The Golden Pavilion, Kyoto"><img src="img/japan-kinkakuji.jpg" width="1200" height="1600" alt="The Golden Pavilion, Kyoto" loading="lazy"></button>
-    <button type="button" class=w data-cap="Shinjuku at night, Tokyo"><img src="img/japan-shinjuku.jpg" width="1600" height="1200" alt="Shinjuku at night, Tokyo" loading="lazy"></button>
-    <button type="button" class=w data-cap="Starters ready to be served, in the kitchen"><img src="img/japan-kitchen.jpg" width="1600" height="900" alt="Starters ready to be served, in the kitchen" loading="lazy"></button>
-    <button type="button" data-cap="Tram at Arashiyama station, Kyoto"><img src="img/japan-arashiyama.jpg" width="1200" height="1600" alt="Tram at Arashiyama station, Kyoto" loading="lazy"></button>
-    <button type="button" data-cap="Maneki-neko, the beckoning cats"><img src="img/japan-cats.jpg" width="1200" height="1600" alt="Maneki-neko, the beckoning cats" loading="lazy"></button>
-    <button type="button" data-cap="Restaurant lanterns"><img src="img/japan-lanterns.jpg" width="1200" height="1600" alt="Restaurant lanterns" loading="lazy"></button>
-    <button type="button" data-cap="City street at dusk"><img src="img/japan-dusk.jpg" width="1200" height="1600" alt="City street at dusk" loading="lazy"></button>
-    <button type="button" data-cap="Tokyo Skytree at night"><img src="img/japan-skytree.jpg" width="1200" height="1600" alt="Tokyo Skytree at night" loading="lazy"></button>
-    <button type="button" data-cap="Boats on a pond in summer"><img src="img/japan-park.jpg" width="1200" height="1600" alt="Boats on a pond in summer" loading="lazy"></button>
-    </div>
-    <div class="pair">
-      <h3>Upcoming internship in Vietnam</h3>
-      <p style="margin:0">From early June to August, I will be doing an internship in Vietnam at Ho Chi Minh City University of Technology (HCMUT). I will be working on a brushless DC synchronous machine (BLDC).</p>
-    </div>
-  </section>
-  <section class="part" id="engagement">
-    <h2>Sustainability &amp; civic engagement</h2>
-    <div class="pair"><h3>Charity runs</h3><p style="margin:0">I have taken part in several sporting events such as charity runs for causes like Breast Cancer Awareness Run or environmental protection. These experiences allowed me to combine my passion for sports with meaningful social and environmental engagement.</p></div>
-    <div class="pair"><h3>Sports coaching</h3><p style="margin:0">I supervised table tennis lessons for younger students, helping them develop their skills and interest in the sport while gaining experience in coaching and group management.</p></div>
-    <div class="pair"><h3>Class representative</h3><p style="margin:0">I served as class representative, acting as a link between students and faculty and helping to improve communication and group organization.</p></div>
-  </section>
-  <section class="part" id="activities">
-    <h2>Sport &amp; other activities</h2>
-    <div class="pair">
-      <div><img src="img/band.jpg" width="1200" height="748" alt="A wind band playing on stage at a Christmas concert" loading="lazy"><h3 style="margin-top:1.2rem">Music</h3>
-        <p>I played the trombone for eight years, until 2020, as part of a music-focused program with adjusted school hours, which allowed me to develop both my instrumental technique and artistic sensitivity.</p></div>
-      <div><img src="img/triathlon.jpg" width="1200" height="798" alt="Eloi running at the Oléron triathlon" loading="lazy"><h3 style="margin-top:1.2rem">Sport</h3>
-        <p>Alongside my musical journey, I played table tennis for five years and practiced triathlon for six years before specializing in running, which I have continued to pursue independently, strengthening my endurance, perseverance, and self-discipline.</p></div>
-    </div>
-  </section>
-  <section class="part" id="career">
-    <h2>Career development</h2>
-    <div class="pair"><h3>A direction, not yet a fixed destination</h3><div><p style="margin:0">I am interested in power electronics and electric machines, but I have not yet decided on one specific job. Rather than choosing too early, I want to build a path that lets me try things out and keeps several options open.</p>
-      <p>My internship in Vietnam on a BLDC machine will be a first way to test this direction.</p></div></div>
-    <div class="pair"><h3>My next steps</h3><ul style="margin-top:0">
-        <li><strong>Energy, SM, then EMA:</strong> after choosing the Energy track at ENSEEIHT, I am choosing the Mechatronic Systems track (SM, <span lang="fr">Systèmes Mécatroniques</span>) for semester 8. For semester 9, I plan to choose the Advanced Electromechanics track (EMA).</li>
-        <li><strong>A gap year between second and third year:</strong> I would like to do a six-month or one-year internship, to gain experience and strengthen my CV.</li>
-        <li><strong>Final-year internship:</strong> this experience should give me a wider choice for the internship that ends my third year.</li>
-        <li><strong>First job:</strong> my goal is to be hired at the end of that final internship.</li>
-      </ul></div>
-    <div class="pair"><h3>My career plan in slides</h3><div><p style="margin:0">These slides, in French, support the talk about my career plan at ENSEEIHT (PPP).</p>
-      <div class="actions" style="margin:1.2rem 0 1.5rem"><a class="btn full" href="ppp/PPP_Eloi_Vermillard.pdf?v=ffa29c43">Open the slides (PDF)</a></div>
-      <a href="ppp/PPP_Eloi_Vermillard.pdf?v=ffa29c43"><img src="img/ppp.jpg?v=ffa29c43" width="1600" height="900" loading="lazy" alt="First slide of the career plan presentation, in French" class="sheet"></a></div></div>
-  </section>
 </div>
-<dialog aria-label="Photo"><img alt=""><p><span></span><button type="button" autofocus>Close</button></p></dialog>
 <script>
-  const box = document.querySelector('dialog');
-  document.querySelectorAll('.gallery button').forEach(b => b.addEventListener('click', () => {
-    const i = b.querySelector('img');
-    box.querySelector('img').src = i.src;
-    box.querySelector('img').alt = i.alt;
-    box.querySelector('span').textContent = b.dataset.cap;
-    box.showModal();
-  }));
-  box.addEventListener('click', e => { if (e.target.tagName !== 'IMG') box.close(); });
+  // Old links such as portfolio.html#career now lead to the new pages
+  const page = {engineering: 'projects', tipe: 'projects', mobility: 'mobility', engagement: 'mobility', activities: 'mobility', career: 'career'}[location.hash.slice(1)];
+  if (page) location.replace(page + '.html' + location.hash);
 </script>
 </main>
 <footer>

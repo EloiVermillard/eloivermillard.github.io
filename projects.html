@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects – Eloi Vermillard</title>
+  <meta name="description" content="Engineering projects in electric machines, power electronics, mechatronics and embedded systems.">
+  <!-- Delete the next line to let search engines list the site -->
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231d1038'/%3E%3Cpath d='M18 4 8 18h7l-1 10 10-14h-7z' fill='%23fbb061'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css?v=c479df4b">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="name" href="index.html">Eloi Vermillard</a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="mobility.html">Mobility &amp; extras</a>
+      <a href="career.html">Career plan</a>
+      <a href="cv.html">CV</a>
+      <a href="videos.html">Videos</a>
+      <a href="https://www.linkedin.com/in/eloivermillard/">LinkedIn</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+<div class="wrap" id="engineering">
+  <div class="top">
+    <h1>Projects</h1>
+    <p class="intro">A selection of design projects and lab work from my electrical engineering course (3EA) at ENSEEIHT, done in teams of two or three. The full reports are in French.</p>
+    <div class="jump"><a href="#power">Electric machines &amp; power electronics</a><a href="#mechatronics">Mechatronics &amp; embedded systems</a><a href="#other">Other coursework</a><a href="#tipe">Before ENSEEIHT</a></div>
+  </div>
+  <section class="part" id="power">
+    <h2>Electric machines &amp; power electronics</h2>
+    <div class="pair">
+      <div><h3>Testing a permanent-magnet synchronous motor</h3>
+        <p class="meta">Team of three · June 2026 · Test bench</p>
+        <p>These motors are common in robotics and embedded systems, because they are powerful for their size. We measured one on a bench, with an industrial drive and an active load as a brake, and compared the results with its datasheet.</p>
+        <ul>
+          <li><strong>As a generator:</strong> 0.14 V per rpm for 0.147 V in the datasheet, and three pole pairs.</li>
+          <li><strong>As a motor:</strong> torque is proportional to current, at 2.26 N·m/A for 2.4 N·m/A in the datasheet, whatever the speed.</li>
+          <li><strong>Efficiency:</strong> up to 85% at 2,000 rpm, but only about 70% at 500 rpm.</li>
+        </ul>
+        <p>We also saw why torque control alone is difficult: unless motor and load torque are exactly equal, the speed drifts.</p>
+        <p class="report"><a href="reports/permanent-magnet-motor.pdf" aria-label="Read the report: Testing a permanent-magnet synchronous motor (PDF, in French)">Read the report (PDF)</a></p></div>
+      <div class="duo2"><img src="img/motor-bench.jpg" width="1200" height="900" alt="Test bench with motors, industrial drives and cables" loading="lazy" style="width:100%"><figure><svg class="chart" viewBox="0 0 560 352" role="img" aria-label="Efficiency against torque: about 67% at 500 rpm, 78% at 1,000 rpm and 84% at 2,000 rpm at full torque"><path d="M60 300H543" stroke="#dcd6e6"/><text x="50" y="305" text-anchor="end">0</text><path d="M60 248H543" stroke="#dcd6e6"/><text x="50" y="253" text-anchor="end">20</text><path d="M60 196H543" stroke="#dcd6e6"/><text x="50" y="201" text-anchor="end">40</text><path d="M60 144H543" stroke="#dcd6e6"/><text x="50" y="149" text-anchor="end">60</text><path d="M60 92H543" stroke="#dcd6e6"/><text x="50" y="97" text-anchor="end">80</text><path d="M60 40H543" stroke="#dcd6e6"/><text x="50" y="45" text-anchor="end">100</text><text x="60" y="322" text-anchor="middle">0</text><text x="140" y="322" text-anchor="middle">2</text><text x="220" y="322" text-anchor="middle">4</text><text x="300" y="322" text-anchor="middle">6</text><text x="380" y="322" text-anchor="middle">8</text><text x="460" y="322" text-anchor="middle">10</text><path d="M101.2 141.1 L172.4 97.3 L230.0 89.6 L293.6 83.7 L354.0 80.1 L394.0 82.4 L433.6 82.6" fill="none" stroke="#4a1a6b" stroke-width="2.5"/><circle cx="101.2" cy="141.1" r="4.5" fill="#4a1a6b"/><circle cx="172.4" cy="97.3" r="4.5" fill="#4a1a6b"/><circle cx="230.0" cy="89.6" r="4.5" fill="#4a1a6b"/><circle cx="293.6" cy="83.7" r="4.5" fill="#4a1a6b"/><circle cx="354.0" cy="80.1" r="4.5" fill="#4a1a6b"/><circle cx="394.0" cy="82.4" r="4.5" fill="#4a1a6b"/><circle cx="433.6" cy="82.6" r="4.5" fill="#4a1a6b"/><text x="446" y="88" style="fill:#4a1a6b;font-weight:600">2,000 rpm</text><path d="M72.0 250.8 L119.6 126.6 L196.0 103.0 L231.2 98.7 L301.6 97.0 L388.0 95.2 L431.2 96.2" fill="none" stroke="#c2410c" stroke-width="2.5"/><circle cx="72.0" cy="250.8" r="4.5" fill="#c2410c"/><circle cx="119.6" cy="126.6" r="4.5" fill="#c2410c"/><circle cx="196.0" cy="103.0" r="4.5" fill="#c2410c"/><circle cx="231.2" cy="98.7" r="4.5" fill="#c2410c"/><circle cx="301.6" cy="97.0" r="4.5" fill="#c2410c"/><circle cx="388.0" cy="95.2" r="4.5" fill="#c2410c"/><circle cx="431.2" cy="96.2" r="4.5" fill="#c2410c"/><text x="446" y="109" style="fill:#c2410c;font-weight:600">1,000 rpm</text><path d="M73.6 263.3 L124.8 151.0 L168.8 131.7 L196.0 127.9 L249.2 122.1 L270.8 118.8 L342.0 120.6 L396.0 119.3 L434.4 124.7" fill="none" stroke="#1d1038" stroke-width="2.5"/><circle cx="73.6" cy="263.3" r="4.5" fill="#1d1038"/><circle cx="124.8" cy="151.0" r="4.5" fill="#1d1038"/><circle cx="168.8" cy="131.7" r="4.5" fill="#1d1038"/><circle cx="196.0" cy="127.9" r="4.5" fill="#1d1038"/><circle cx="249.2" cy="122.1" r="4.5" fill="#1d1038"/><circle cx="270.8" cy="118.8" r="4.5" fill="#1d1038"/><circle cx="342.0" cy="120.6" r="4.5" fill="#1d1038"/><circle cx="396.0" cy="119.3" r="4.5" fill="#1d1038"/><circle cx="434.4" cy="124.7" r="4.5" fill="#1d1038"/><text x="446" y="131" style="fill:#1d1038;font-weight:600">500 rpm</text><text x="60" y="16">Efficiency of drive and motor (%)</text><text x="543" y="346" text-anchor="end">Torque (N·m)</text></svg><figcaption>Measured efficiency at three speeds. It improves with load and with speed.</figcaption></figure></div>
+    </div>
+    <div class="pair">
+      <div><h3>Building and testing a 45 W buck converter</h3>
+        <p class="meta">Team of two · Soldering, oscilloscope</p>
+        <p>In three sessions, we soldered the components onto the board, prepared the MOSFET’s control signal, then measured the converter. It turns 30 V into 15 V, 10 V or 5 V at up to 3 A.</p>
+        <p>We chose the gate resistor from the MOSFET’s datasheet to set its switching time, and observed the currents during switching to locate the losses. The efficiency stays around 90%.</p>
+        <p>At low load, below about 0.5 A at 100 kHz, the current in the inductor becomes discontinuous and the output voltage rises.</p>
+        <p class="report"><a href="reports/buck-converter.pdf" aria-label="Read the report: Building and testing a 45 W buck converter (PDF, in French)">Read the report (PDF)</a></p></div>
+      <div class="duo2"><img src="img/buck-board.jpg" width="1200" height="900" alt="The converter’s green circuit board, with probes and power cables connected" loading="lazy" style="width:100%">
+        <div class="scroll"><table class="num"><caption>What we expected and what we measured</caption>
+        <thead><tr><th scope="col">Quantity</th><th scope="col">Expected</th><th scope="col">Measured</th></tr></thead>
+        <tbody><tr><th scope="row">Gate delay</th><td>50 ns</td><td>54 ns</td></tr><tr><th scope="row">Output voltage ripple</th><td>625 mV</td><td>620 mV</td></tr><tr><th scope="row">Inductor current ripple</th><td>1.1 A</td><td>1.52 A</td></tr></tbody></table></div></div>
+    </div>
+    <div class="pair">
+      <div><h3>Power supply for testing high-speed trains</h3>
+        <p class="meta">Team of two · 2026–2027 · PLECS simulation</p>
+        <p>A French test centre for TGV and ICE trains only has a 25 kV, 50 Hz supply, but German and Swiss lines run at 15 kV, 16.66 Hz. Starting from the SNCF specification, we sized and simulated the 1.5 MW converter that turns one into the other.</p>
+        <ul>
+          <li><strong>Output filter</strong> (3.27 mH, 268 µF): current ripple of about 20% and voltage ripple under 5%, as required.</li>
+          <li><strong>Input filter:</strong> a resonant trap at 33 Hz absorbs the power fluctuation of a single-phase load, and a low-pass filter removes the switching harmonics.</li>
+          <li><strong>Full chain</strong> with both transformers and the rectifier: 15.25 kV at 102 A, against a minimum of 13 kV.</li>
+        </ul>
+        <p>We also explained the voltage drop under load. It comes mainly from the rectifier, whose diodes cannot switch instantly because of the transformer’s inductance.</p>
+        <p class="report"><a href="reports/train-power-supply.pdf" aria-label="Read the report: Power supply for testing high-speed trains (PDF, in French)">Read the report (PDF)</a></p></div>
+      <figure><svg class="chart" viewBox="0 0 560 352" role="img" aria-label="Output voltage against output current: from 17.1 kV at 11 A down to 15.25 kV at 102 A, inside the 13 to 17.2 kV limits"><path d="M60 300H543" stroke="#dcd6e6"/><text x="50" y="305" text-anchor="end">12</text><path d="M60 256H543" stroke="#dcd6e6"/><text x="50" y="261" text-anchor="end">13</text><path d="M60 212H543" stroke="#dcd6e6"/><text x="50" y="217" text-anchor="end">14</text><path d="M60 168H543" stroke="#dcd6e6"/><text x="50" y="173" text-anchor="end">15</text><path d="M60 124H543" stroke="#dcd6e6"/><text x="50" y="129" text-anchor="end">16</text><path d="M60 80H543" stroke="#dcd6e6"/><text x="50" y="85" text-anchor="end">17</text><path d="M60 36H543" stroke="#dcd6e6"/><text x="50" y="41" text-anchor="end">18</text><text x="60" y="322" text-anchor="middle">0</text><text x="152" y="322" text-anchor="middle">20</text><text x="244" y="322" text-anchor="middle">40</text><text x="336" y="322" text-anchor="middle">60</text><text x="428" y="322" text-anchor="middle">80</text><text x="520" y="322" text-anchor="middle">100</text><path d="M60 71.2H543" stroke="#c2410c" stroke-width="2" stroke-dasharray="7 5"/><text x="540" y="62.2" text-anchor="end" fill="#c2410c">Upper limit: 17.2 kV</text><path d="M60 256.0H543" stroke="#c2410c" stroke-width="2" stroke-dasharray="7 5"/><text x="540" y="247.0" text-anchor="end" fill="#c2410c">Lower limit: 13 kV</text><path d="M112.5 74.7 L117.1 75.6 L125.9 71.2 L133.2 72.1 L147.0 78.7 L163.7 84.0 L188.8 88.4 L230.1 95.8 L314.3 111.2 L527.6 157.0" fill="none" stroke="#4a1a6b" stroke-width="2.5"/><circle cx="112.5" cy="74.7" r="4.5" fill="#4a1a6b"/><circle cx="117.1" cy="75.6" r="4.5" fill="#4a1a6b"/><circle cx="125.9" cy="71.2" r="4.5" fill="#4a1a6b"/><circle cx="133.2" cy="72.1" r="4.5" fill="#4a1a6b"/><circle cx="147.0" cy="78.7" r="4.5" fill="#4a1a6b"/><circle cx="163.7" cy="84.0" r="4.5" fill="#4a1a6b"/><circle cx="188.8" cy="88.4" r="4.5" fill="#4a1a6b"/><circle cx="230.1" cy="95.8" r="4.5" fill="#4a1a6b"/><circle cx="314.3" cy="111.2" r="4.5" fill="#4a1a6b"/><circle cx="527.6" cy="157.0" r="4.5" fill="#4a1a6b"/><text x="60" y="16">Output voltage (kV rms)</text><text x="543" y="346" text-anchor="end">Output current (A rms)</text></svg><figcaption>Simulated output voltage of the complete supply, for ten loads from 150 to 1,500 Ω.</figcaption></figure>
+    </div>
+    <div class="pair">
+      <div><h3>Electrical network of an aircraft</h3>
+        <p class="meta">Team of three · June 2026 · PLECS simulation</p>
+        <p>More electric aircraft need a stable on-board network. We simulated one: an alternator turning at 12,000 rpm, a rectifier and a filter that supply a 270 V DC bus, then a battery with a two-way converter.</p>
+        <ul>
+          <li><strong>Filter:</strong> the 72 V ripple left by the rectifier falls to 0.43 V.</li>
+          <li><strong>Side effect:</strong> the rectifier makes the torque on the alternator’s shaft oscillate by 30 N·m, at 2,400 Hz.</li>
+          <li><strong>Battery:</strong> it charges when the load is low and helps when the load is high, so the bus voltage drops 40% less.</li>
+        </ul>
+        <p class="report"><a href="reports/aircraft-power-network.pdf" aria-label="Read the report: Electrical network of an aircraft (PDF, in French)">Read the report (PDF)</a></p></div>
+      <figure><svg class="chart" viewBox="0 0 560 352" role="img" aria-label="Bus voltage against load current: without a battery it falls from 294 V to 241 V, with a battery only from 284 V to 252 V"><path d="M60 300H543" stroke="#dcd6e6"/><text x="50" y="305" text-anchor="end">230</text><path d="M60 262.3H543" stroke="#dcd6e6"/><text x="50" y="267.3" text-anchor="end">240</text><path d="M60 224.6H543" stroke="#dcd6e6"/><text x="50" y="229.6" text-anchor="end">250</text><path d="M60 186.9H543" stroke="#dcd6e6"/><text x="50" y="191.9" text-anchor="end">260</text><path d="M60 149.2H543" stroke="#dcd6e6"/><text x="50" y="154.2" text-anchor="end">270</text><path d="M60 111.5H543" stroke="#dcd6e6"/><text x="50" y="116.5" text-anchor="end">280</text><path d="M60 73.8H543" stroke="#dcd6e6"/><text x="50" y="78.8" text-anchor="end">290</text><path d="M60 36.1H543" stroke="#dcd6e6"/><text x="50" y="41.1" text-anchor="end">300</text><text x="60" y="322" text-anchor="middle">0</text><text x="138" y="322" text-anchor="middle">100</text><text x="216" y="322" text-anchor="middle">200</text><text x="294" y="322" text-anchor="middle">300</text><text x="372" y="322" text-anchor="middle">400</text><text x="450" y="322" text-anchor="middle">500</text><text x="528" y="322" text-anchor="middle">600</text><path d="M99.0 60.6 L138.0 79.1 L216.0 115.6 L372.0 188.8 L528.0 260.0" fill="none" stroke="#c2410c" stroke-width="2.5"/><circle cx="99.0" cy="60.6" r="4.5" fill="#c2410c"/><circle cx="138.0" cy="79.1" r="4.5" fill="#c2410c"/><circle cx="216.0" cy="115.6" r="4.5" fill="#c2410c"/><circle cx="372.0" cy="188.8" r="4.5" fill="#c2410c"/><circle cx="528.0" cy="260.0" r="4.5" fill="#c2410c"/><text x="420" y="262" text-anchor="end" style="fill:#c2410c;font-weight:600">Without battery</text><path d="M99.0 95.7 L138.0 107.0 L216.0 128.8 L372.0 173.0 L528.0 217.1" fill="none" stroke="#4a1a6b" stroke-width="2.5"/><circle cx="99.0" cy="95.7" r="4.5" fill="#4a1a6b"/><circle cx="138.0" cy="107.0" r="4.5" fill="#4a1a6b"/><circle cx="216.0" cy="128.8" r="4.5" fill="#4a1a6b"/><circle cx="372.0" cy="173.0" r="4.5" fill="#4a1a6b"/><circle cx="528.0" cy="217.1" r="4.5" fill="#4a1a6b"/><text x="540" y="180" text-anchor="end" style="fill:#4a1a6b;font-weight:600">With battery</text><text x="60" y="16">Bus voltage (V)</text><text x="543" y="346" text-anchor="end">Load current (A)</text></svg><figcaption>Average bus voltage in simulation. The flatter the line, the more stable the network.</figcaption></figure>
+    </div>
+  </section>
+  <section class="part" id="mechatronics">
+    <h2>Mechatronics &amp; embedded systems</h2>
+    <div class="pair">
+      <div><h3>Driving the BoB robot</h3>
+        <p class="meta">Two projects, in teams of two · C, Nios II processor on FPGA</p>
+        <p>BoB has four DC motors, three line sensors, three ultrasonic distance sensors and a joystick. I worked on it twice.</p>
+        <h4>Part 1: making it move (January 2026)</h4>
+        <p>We started from the hardware. We worked out the logic that gives each device its own memory address, checked it on an oscilloscope, then wrote the C functions for each device and combined them into three modes:</p>
+        <ul>
+          <li>follow the joystick and stop when it is released;</li>
+          <li>follow the joystick and keep the last command;</li>
+          <li>follow a black line without a driver.</li>
+        </ul>
+        <p>In all three, the robot stops when an obstacle is less than 30 cm away. Its weak point was tight bends, where it could lose the line.</p>
+        <p class="report"><a href="reports/bob-robot-part-1.pdf" aria-label="Read the report: Driving the BoB robot, part 1 (PDF, in French)">Read the report, part 1 (PDF)</a></p>
+        <h4>Part 2: making it react faster (2026–2027)</h4>
+        <p>We then compared three ways of programming the same behaviour. For the third, we also designed logic inside the FPGA: a four-state machine that detects each change of a sensor and triggers an interrupt.</p>
+        <p>Our conclusion is to combine two methods: events for safety and the joystick, and a slow timer to notice when the line is lost.</p>
+        <p class="report"><a href="reports/bob-robot-part-2.pdf" aria-label="Read the report: Driving the BoB robot, part 2 (PDF, in French)">Read the report, part 2 (PDF)</a></p></div>
+      <div><img src="img/bob-robot.jpg" width="900" height="675" alt="The BoB robot seen from above: an electronic board between four wheels" loading="lazy" style="margin-bottom:1.8rem;width:100%"><div class="scroll"><table><caption>Part 2: what we learned from the three versions</caption>
+        <thead><tr><th scope="col">Method</th><th scope="col">Reaction time</th><th scope="col">Main limit</th></tr></thead>
+        <tbody><tr><th scope="row">Polling loop</th><td>One full loop</td><td>One slow task delays everything, even the emergency stop</td></tr>
+        <tr><th scope="row">Timer interrupts</th><td>One timer period</td><td>Needs priorities and protected shared data</td></tr>
+        <tr><th scope="row">Event interrupts</th><td>A few microseconds after the event</td><td>Extra logic in the FPGA, and no reaction if nothing changes</td></tr></tbody></table></div></div>
+    </div>
+    <div class="pair">
+      <div><h3>Position control of a motorised throttle</h3>
+        <p class="meta">Team of three · December 2026 · Test bench and oscilloscope</p>
+        <p>In a modern car, the accelerator pedal sends a signal and a small DC motor opens the throttle. We measured how the throttle responds, modelled it (Broïda method: 176 ms time constant, 29 ms delay), then built analogue P, PI and PID controllers.</p>
+        <ul>
+          <li>The proportional controller leaves an error, because of the return spring. The integral action removes it.</li>
+          <li>The derivative action brings little speed here, and makes the command very noisy. We sized a filter to correct this, but did not have time to test it.</li>
+        </ul>
+        <p class="report"><a href="reports/throttle-control.pdf" aria-label="Read the report: Position control of a motorised throttle (PDF, in French)">Read the report (PDF)</a></p></div>
+      <div class="duo2"><figure><img src="img/throttle-position.jpg" width="662" height="330" alt="Oscilloscope screen: the position follows the square setpoint closely" loading="lazy"><figcaption>PID: the position (blue) follows the setpoint (yellow).</figcaption></figure>
+        <figure><img src="img/throttle-command.jpg" width="662" height="330" alt="Oscilloscope screen: the command signal is covered in noise" loading="lazy"><figcaption>The command (blue) is very noisy without a filter.</figcaption></figure></div>
+    </div>
+  </section>
+  <section class="part" id="other">
+    <h2>Other coursework</h2>
+    <ul class="also">
+      <li><strong>Power:</strong> medium and low voltage network of a 17.5 MWp solar farm, and current control of a battery charger.</li>
+      <li><strong>Automatic control:</strong> position control of a DC motor, digital control, and finding the model of an unknown system.</li>
+      <li><strong>Physics:</strong> locating faults in coaxial cables, and modelling transistors for circuit simulation.</li>
+      <li><strong>Machines:</strong> sizing synchronous, asynchronous and DC machines.</li>
+    </ul>
+  </section>
+  <section class="part" id="tipe">
+    <h2>Before ENSEEIHT</h2>
+    <div class="pair">
+      <div><h3>How to keep a solar panel cool</h3>
+        <p>Solar panels lose efficiency as they heat up. I compared three identical panels, one on the ground, one slightly raised and one ventilated, and confirmed that <strong>efficiency decreases as temperature rises</strong>. I then modelled in Python how the height above the roof and the wind speed change the panel’s temperature.</p></div>
+      <div class="duo"><img src="img/panels.jpg" width="1200" height="470" alt="Three solar panels on a wooden board: one flat, one slightly raised, one raised above fans" loading="lazy" style="object-position:20% 50%"><img src="img/model.jpg" width="840" height="514" alt="Graph of panel temperature against height in metres and wind speed in metres per second" loading="lazy" style="object-fit:contain"></div>
+    </div>
+  </section>
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      <h2>Work with me</h2>
+      <p>Let’s make something great together.</p>
+      <p><a href="mailto:eloi.vermillard@gmail.com">eloi.vermillard@gmail.com</a><br><a href="https://www.linkedin.com/in/eloivermillard/">linkedin.com/in/eloivermillard</a></p>
+    </div>
+    <small>© Eloi Vermillard. Rights reserved</small>
+  </div>
+</footer>
+</body>
+</html>
