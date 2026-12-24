@@ -69,8 +69,11 @@ dialog img{max-width:94vw;max-height:88vh}
 dialog p{color:#fff;margin:.6rem 0 0;display:flex;justify-content:space-between;gap:1rem;max-width:none}
 dialog button{font:inherit;color:#fff;background:none;border:1px solid #fff8;padding:.2rem .8rem;cursor:pointer}
 .sheet{border:1px solid var(--line);width:100%}
-.video{position:relative;aspect-ratio:16/9;background:var(--night)}
-.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video{display:block;position:relative;aspect-ratio:16/9;background:#000}
+.video img{width:100%;height:100%;object-fit:cover}
+.video svg{position:absolute;left:1rem;bottom:1rem;width:4rem;fill:var(--ink)}
+.video svg path{fill:#fff}
+.video:hover svg{fill:var(--hot)}
 footer{background:var(--tint)}
 footer .wrap{padding-block:3rem;display:flex;flex-wrap:wrap;gap:1.5rem 4rem;justify-content:space-between;align-items:end}
 footer p{margin:.3rem 0 0}
