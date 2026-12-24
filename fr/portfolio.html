@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>E-Portfolio – Eloi Vermillard</title>
+  <meta name="description" content="Projets, mobilité internationale et projet professionnel.">
+  <!-- Delete the next line to let search engines list the site -->
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231d1038'/%3E%3Cpath d='M18 4 8 18h7l-1 10 10-14h-7z' fill='%23fbb061'/%3E%3C/svg%3E">
+  <link rel="alternate" hreflang="en" href="https://eloivermillard.github.io/portfolio.html">
+  <link rel="alternate" hreflang="fr" href="https://eloivermillard.github.io/fr/portfolio.html">
+  <link rel="stylesheet" href="../style.css?v=be158533">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="name" href="index.html">Eloi Vermillard</a>
+    <div class="lang"><a href="../portfolio.html" lang="en" hreflang="en" aria-label="English version">EN</a><span aria-current="true">FR</span></div>
+    <nav aria-label="Menu principal">
+      <a href="index.html">Accueil</a>
+      <a href="projects.html">Projets</a>
+      <a href="mobility.html">International et activités</a>
+      <a href="career.html">Projet professionnel</a>
+      <a href="cv.html">CV</a>
+      <a href="videos.html">Vidéos</a>
+      <a href="https://www.linkedin.com/in/eloivermillard/">LinkedIn</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+<div class="wrap">
+  <div class="top"><h1>E-Portfolio</h1></div>
+  <div class="doors" style="margin-bottom:5rem">
+    <a href="projects.html"><h2>Projets</h2><p>Machines électriques, électronique de puissance, mécatronique</p></a>
+    <a href="mobility.html"><h2>International et activités</h2><p>Japon, Vietnam, engagement citoyen, sport et musique</p></a>
+    <a href="career.html"><h2>Projet professionnel</h2><p>Mes prochaines étapes et mon diaporama</p></a>
+  </div>
+</div>
+<script>
+  // Old links such as portfolio.html#career now lead to the new pages
+  const page = {engineering: 'projects', tipe: 'projects', mobility: 'mobility', engagement: 'mobility', activities: 'mobility', career: 'career'}[location.hash.slice(1)];
+  if (page) location.replace(page + '.html' + location.hash);
+</script>
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      <h2>Travaillons ensemble</h2>
+      <p>Construisons quelque chose de bien ensemble.</p>
+      <p><a href="mailto:eloi.vermillard@gmail.com">eloi.vermillard@gmail.com</a><br><a href="https://www.linkedin.com/in/eloivermillard/">linkedin.com/in/eloivermillard</a></p>
+    </div>
+    <small>© Eloi Vermillard. Tous droits réservés</small>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projets – Eloi Vermillard</title>
+  <meta name="description" content="Projets d’ingénierie en machines électriques, électronique de puissance, mécatronique et systèmes embarqués.">
+  <!-- Delete the next line to let search engines list the site -->
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231d1038'/%3E%3Cpath d='M18 4 8 18h7l-1 10 10-14h-7z' fill='%23fbb061'/%3E%3C/svg%3E">
+  <link rel="alternate" hreflang="en" href="https://eloivermillard.github.io/projects.html">
+  <link rel="alternate" hreflang="fr" href="https://eloivermillard.github.io/fr/projects.html">
+  <link rel="stylesheet" href="../style.css?v=be158533">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="name" href="index.html">Eloi Vermillard</a>
+    <div class="lang"><a href="../projects.html" lang="en" hreflang="en" aria-label="English version">EN</a><span aria-current="true">FR</span></div>
+    <nav aria-label="Menu principal">
+      <a href="index.html">Accueil</a>
+      <a href="projects.html" aria-current="page">Projets</a>
+      <a href="mobility.html">International et activités</a>
+      <a href="career.html">Projet professionnel</a>
+      <a href="cv.html">CV</a>
+      <a href="videos.html">Vidéos</a>
+      <a href="https://www.linkedin.com/in/eloivermillard/">LinkedIn</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+<div class="wrap" id="engineering">
+  <div class="top">
+    <h1>Projets</h1>
+    <p class="intro">Une sélection de bureaux d’études et de travaux pratiques de ma formation 3EA à l’ENSEEIHT, réalisés à deux ou trois. Chaque rapport complet peut être ouvert en PDF.</p>
+    <div class="jump"><a href="#power">Machines électriques et électronique de puissance</a><a href="#mechatronics">Mécatronique et systèmes embarqués</a><a href="#other">Autres travaux</a><a href="#tipe">Avant l’ENSEEIHT</a></div>
+  </div>
+  <section class="part" id="power">
+    <h2>Machines électriques et électronique de puissance</h2>
+    <div class="pair">
+      <div><h3>Essais d’une machine synchrone à aimants permanents</h3>
+        <p class="meta">En trinôme · Juin 2026 · Banc d’essai</p>
+        <p>Ces machines sont courantes en robotique et dans les systèmes embarqués, car elles sont puissantes pour leur taille. Nous en avons mesuré une sur un banc, avec un variateur industriel et une charge active comme frein, puis nous avons comparé les résultats aux données du constructeur.</p>
+        <ul>
+          <li><strong>En génératrice :</strong> 0,14 V par tr/min, pour 0,147 V annoncé par le constructeur, et trois paires de pôles.</li>
+          <li><strong>En moteur :</strong> le couple est proportionnel au courant, avec 2,26 N·m/A pour 2,4 N·m/A annoncés, quelle que soit la vitesse.</li>
+          <li><strong>Rendement :</strong> jusqu’à 85 % à 2 000 tr/min, mais seulement 70 % environ à 500 tr/min.</li>
+        </ul>
+        <p>Nous avons aussi vu pourquoi la commande en couple seule est délicate : si le couple de la machine et celui de la charge ne sont pas exactement égaux, la vitesse dérive.</p>
+        <p class="report"><a href="../reports/permanent-magnet-motor.pdf" aria-label="Lire le rapport : Essais d’une machine synchrone à aimants permanents (PDF)">Lire le rapport (PDF)</a></p></div>
+      <div class="duo2"><img src="../img/motor-bench.jpg" width="1200" height="900" alt="Banc d’essai avec des machines, des variateurs industriels et des câbles" loading="lazy" style="width:100%"><figure><svg class="chart" viewBox="0 0 560 352" role="img" aria-label="Rendement en fonction du couple : environ 67 % à 500 tr/min, 78 % à 1 000 tr/min et 84 % à 2 000 tr/min à plein couple"><path d="M60 300H543" stroke="#dcd6e6"/><text x="50" y="305" text-anchor="end">0</text><path d="M60 248H543" stroke="#dcd6e6"/><text x="50" y="253" text-anchor="end">20</text><path d="M60 196H543" stroke="#dcd6e6"/><text x="50" y="201" text-anchor="end">40</text><path d="M60 144H543" stroke="#dcd6e6"/><text x="50" y="149" text-anchor="end">60</text><path d="M60 92H543" stroke="#dcd6e6"/><text x="50" y="97" text-anchor="end">80</text><path d="M60 40H543" stroke="#dcd6e6"/><text x="50" y="45" text-anchor="end">100</text><text x="60" y="322" text-anchor="middle">0</text><text x="140" y="322" text-anchor="middle">2</text><text x="220" y="322" text-anchor="middle">4</text><text x="300" y="322" text-anchor="middle">6</text><text x="380" y="322" text-anchor="middle">8</text><text x="460" y="322" text-anchor="middle">10</text><path d="M101.2 141.1 L172.4 97.3 L230.0 89.6 L293.6 83.7 L354.0 80.1 L394.0 82.4 L433.6 82.6" fill="none" stroke="#4a1a6b" stroke-width="2.5"/><circle cx="101.2" cy="141.1" r="4.5" fill="#4a1a6b"/><circle cx="172.4" cy="97.3" r="4.5" fill="#4a1a6b"/><circle cx="230.0" cy="89.6" r="4.5" fill="#4a1a6b"/><circle cx="293.6" cy="83.7" r="4.5" fill="#4a1a6b"/><circle cx="354.0" cy="80.1" r="4.5" fill="#4a1a6b"/><circle cx="394.0" cy="82.4" r="4.5" fill="#4a1a6b"/><circle cx="433.6" cy="82.6" r="4.5" fill="#4a1a6b"/><text x="446" y="88" style="fill:#4a1a6b;font-weight:600">2 000 tr/min</text><path d="M72.0 250.8 L119.6 126.6 L196.0 103.0 L231.2 98.7 L301.6 97.0 L388.0 95.2 L431.2 96.2" fill="none" stroke="#c2410c" stroke-width="2.5"/><circle cx="72.0" cy="250.8" r="4.5" fill="#c2410c"/><circle cx="119.6" cy="126.6" r="4.5" fill="#c2410c"/><circle cx="196.0" cy="103.0" r="4.5" fill="#c2410c"/><circle cx="231.2" cy="98.7" r="4.5" fill="#c2410c"/><circle cx="301.6" cy="97.0" r="4.5" fill="#c2410c"/><circle cx="388.0" cy="95.2" r="4.5" fill="#c2410c"/><circle cx="431.2" cy="96.2" r="4.5" fill="#c2410c"/><text x="446" y="109" style="fill:#c2410c;font-weight:600">1 000 tr/min</text><path d="M73.6 263.3 L124.8 151.0 L168.8 131.7 L196.0 127.9 L249.2 122.1 L270.8 118.8 L342.0 120.6 L396.0 119.3 L434.4 124.7" fill="none" stroke="#1d1038" stroke-width="2.5"/><circle cx="73.6" cy="263.3" r="4.5" fill="#1d1038"/><circle cx="124.8" cy="151.0" r="4.5" fill="#1d1038"/><circle cx="168.8" cy="131.7" r="4.5" fill="#1d1038"/><circle cx="196.0" cy="127.9" r="4.5" fill="#1d1038"/><circle cx="249.2" cy="122.1" r="4.5" fill="#1d1038"/><circle cx="270.8" cy="118.8" r="4.5" fill="#1d1038"/><circle cx="342.0" cy="120.6" r="4.5" fill="#1d1038"/><circle cx="396.0" cy="119.3" r="4.5" fill="#1d1038"/><circle cx="434.4" cy="124.7" r="4.5" fill="#1d1038"/><text x="446" y="131" style="fill:#1d1038;font-weight:600">500 tr/min</text><text x="60" y="16">Rendement variateur + machine (%)</text><text x="543" y="346" text-anchor="end">Couple (N·m)</text></svg><figcaption>Rendement mesuré à trois vitesses. Il augmente avec la charge et avec la vitesse.</figcaption></figure></div>
+    </div>
+    <div class="pair">
+      <div><h3>Fabrication et test d’un hacheur de 45 W</h3>
+        <p class="meta">En binôme · Soudure, oscilloscope</p>
+        <p>En trois séances, nous avons soudé les composants sur la carte, préparé le signal de commande du MOSFET, puis mesuré les performances du convertisseur. Il abaisse une tension de 30 V à 15 V, 10 V ou 5 V, jusqu’à 3 A.</p>
+        <p>Nous avons choisi la résistance de grille à partir de la documentation du MOSFET pour régler son temps de commutation, puis observé les courants pendant les commutations pour repérer les pertes. Le rendement reste autour de 90 %.</p>
+        <p>À faible charge, en dessous de 0,5 A environ à 100 kHz, le courant dans l’inductance devient discontinu et la tension de sortie augmente.</p>
+        <p class="report"><a href="../reports/buck-converter.pdf" aria-label="Lire le rapport : Fabrication et test d’un hacheur de 45 W (PDF)">Lire le rapport (PDF)</a></p></div>
+      <div class="duo2"><img src="../img/buck-board.jpg" width="1200" height="900" alt="La carte électronique verte du convertisseur, avec des sondes et des câbles d’alimentation branchés" loading="lazy" style="width:100%">
+        <div class="scroll"><table class="num"><caption>Ce que nous attendions et ce que nous avons mesuré</caption>
+        <thead><tr><th scope="col">Grandeur</th><th scope="col">Attendu</th><th scope="col">Mesuré</th></tr></thead>
+        <tbody><tr><th scope="row">Retard de grille</th><td>50 ns</td><td>54 ns</td></tr><tr><th scope="row">Ondulation de la tension de sortie</th><td>625 mV</td><td>620 mV</td></tr><tr><th scope="row">Ondulation du courant dans l’inductance</th><td>1,1 A</td><td>1,52 A</td></tr></tbody></table></div></div>
+    </div>
+    <div class="pair">
+      <div><h3>Alimentation d’essai pour trains à grande vitesse</h3>
+        <p class="meta">En binôme · 2026–2027 · Simulation PLECS</p>
+        <p>Un centre d’essais français pour les TGV et les ICE ne dispose que d’une alimentation 25 kV, 50 Hz, alors que les lignes allemandes et suisses sont en 15 kV, 16,66 Hz. À partir du cahier des charges de la SNCF, nous avons dimensionné et simulé le convertisseur de 1,5 MW qui permet de passer de l’une à l’autre.</p>
+        <ul>
+          <li><strong>Filtre de sortie</strong> (3,27 mH, 268 µF) : ondulation de courant d’environ 20 % et ondulation de tension inférieure à 5 %, comme demandé.</li>
+          <li><strong>Filtre d’entrée :</strong> un circuit résonant à 33 Hz absorbe la puissance fluctuante de la charge monophasée, et un filtre passe-bas élimine les harmoniques de découpage.</li>
+          <li><strong>Chaîne complète</strong> avec les deux transformateurs et le redresseur : 15,25 kV à 102 A, pour un minimum de 13 kV.</li>
+        </ul>
+        <p>Nous avons aussi expliqué la chute de tension en charge. Elle vient surtout du redresseur : ses diodes ne peuvent pas commuter instantanément, à cause de l’inductance du transformateur.</p>
+        <p class="report"><a href="../reports/train-power-supply.pdf" aria-label="Lire le rapport : Alimentation d’essai pour trains à grande vitesse (PDF)">Lire le rapport (PDF)</a></p></div>
+      <figure><svg class="chart" viewBox="0 0 560 352" role="img" aria-label="Tension de sortie en fonction du courant de sortie : de 17,1 kV à 11 A jusqu’à 15,25 kV à 102 A, dans les limites de 13 à 17,2 kV"><path d="M60 300H543" stroke="#dcd6e6"/><text x="50" y="305" text-anchor="end">12</text><path d="M60 256H543" stroke="#dcd6e6"/><text x="50" y="261" text-anchor="end">13</text><path d="M60 212H543" stroke="#dcd6e6"/><text x="50" y="217" text-anchor="end">14</text><path d="M60 168H543" stroke="#dcd6e6"/><text x="50" y="173" text-anchor="end">15</text><path d="M60 124H543" stroke="#dcd6e6"/><text x="50" y="129" text-anchor="end">16</text><path d="M60 80H543" stroke="#dcd6e6"/><text x="50" y="85" text-anchor="end">17</text><path d="M60 36H543" stroke="#dcd6e6"/><text x="50" y="41" text-anchor="end">18</text><text x="60" y="322" text-anchor="middle">0</text><text x="152" y="322" text-anchor="middle">20</text><text x="244" y="322" text-anchor="middle">40</text><text x="336" y="322" text-anchor="middle">60</text><text x="428" y="322" text-anchor="middle">80</text><text x="520" y="322" text-anchor="middle">100</text><path d="M60 71.2H543" stroke="#c2410c" stroke-width="2" stroke-dasharray="7 5"/><text x="540" y="62.2" text-anchor="end" fill="#c2410c">Limite haute : 17,2 kV</text><path d="M60 256.0H543" stroke="#c2410c" stroke-width="2" stroke-dasharray="7 5"/><text x="540" y="247.0" text-anchor="end" fill="#c2410c">Limite basse : 13 kV</text><path d="M112.5 74.7 L117.1 75.6 L125.9 71.2 L133.2 72.1 L147.0 78.7 L163.7 84.0 L188.8 88.4 L230.1 95.8 L314.3 111.2 L527.6 157.0" fill="none" stroke="#4a1a6b" stroke-width="2.5"/><circle cx="112.5" cy="74.7" r="4.5" fill="#4a1a6b"/><circle cx="117.1" cy="75.6" r="4.5" fill="#4a1a6b"/><circle cx="125.9" cy="71.2" r="4.5" fill="#4a1a6b"/><circle cx="133.2" cy="72.1" r="4.5" fill="#4a1a6b"/><circle cx="147.0" cy="78.7" r="4.5" fill="#4a1a6b"/><circle cx="163.7" cy="84.0" r="4.5" fill="#4a1a6b"/><circle cx="188.8" cy="88.4" r="4.5" fill="#4a1a6b"/><circle cx="230.1" cy="95.8" r="4.5" fill="#4a1a6b"/><circle cx="314.3" cy="111.2" r="4.5" fill="#4a1a6b"/><circle cx="527.6" cy="157.0" r="4.5" fill="#4a1a6b"/><text x="60" y="16">Tension de sortie (kV efficace)</text><text x="543" y="346" text-anchor="end">Courant de sortie (A efficace)</text></svg><figcaption>Tension de sortie simulée de l’alimentation complète, pour dix charges de 150 à 1 500 Ω.</figcaption></figure>
+    </div>
+    <div class="pair">
+      <div><h3>Réseau électrique d’une centrale solaire de 17,5 MWc</h3>
+        <p class="meta">En trinôme · Octobre 2026 · HTA et BT</p>
+        <p>À partir d’un projet réel à Grand-Brassac (Dordogne), avec 36 108 modules solaires, nous avons conçu le réseau électrique entre les onduleurs et le réseau public 20 kV.</p>
+        <ul>
+          <li><strong>Architecture :</strong> huit postes de transformation sur deux antennes. Cette solution demande moins de câble, mais un défaut au début d’une antenne arrête toute l’antenne jusqu’à la réparation.</li>
+          <li><strong>HTA :</strong> 462 A au poste de livraison et un courant de court-circuit maximal de 8,66 kA, d’où le choix de cellules 630 A tenant 12,5 kA.</li>
+          <li><strong>BT :</strong> chute de tension totale de 1,27 V entre l’onduleur et le transformateur, bien en dessous de la limite de 1 % (4 V).</li>
+        </ul>
+        <p>Nous avons travaillé avec les documents utilisés en bureau d’études : la norme NF C 13-200 et les catalogues Schneider Electric.</p>
+        <p class="report"><a href="../reports/solar-farm-network.pdf" aria-label="Lire le rapport : Réseau électrique d’une centrale solaire de 17,5 MWc (PDF)">Lire le rapport (PDF)</a></p></div>
+      <figure><svg class="chart" viewBox="0 0 570 270" role="img" aria-label="Schéma simplifié : le réseau public alimente un poste de livraison, qui alimente une antenne de cinq postes et une antenne de trois postes de transformation"><path d="M124 150H160M280 130H330V60H545M280 170H330V240H440" fill="none" stroke="#c2410c" stroke-width="3"/><rect x="4" y="120" width="120" height="60" fill="#f4f1f8" stroke="#4a1a6b"/><text x="64.0" y="147.0" text-anchor="middle" fill="#1d1038">Réseau public</text><text x="64.0" y="166.0" text-anchor="middle" fill="#1d1038">20 kV</text><rect x="160" y="110" width="120" height="80" fill="#1d1038" stroke="#4a1a6b"/><text x="220.0" y="147.0" text-anchor="middle" fill="#fff">Poste de</text><text x="220.0" y="166.0" text-anchor="middle" fill="#fff">livraison</text><rect x="345" y="42" width="34" height="36" fill="#fff" stroke="#4a1a6b"/><text x="362.0" y="65.0" text-anchor="middle" fill="#1d1038">1</text><rect x="387" y="42" width="34" height="36" fill="#fff" stroke="#4a1a6b"/><text x="404.0" y="65.0" text-anchor="middle" fill="#1d1038">2</text><rect x="429" y="42" width="34" height="36" fill="#fff" stroke="#4a1a6b"/><text x="446.0" y="65.0" text-anchor="middle" fill="#1d1038">3</text><rect x="471" y="42" width="34" height="36" fill="#fff" stroke="#4a1a6b"/><text x="488.0" y="65.0" text-anchor="middle" fill="#1d1038">4</text><rect x="513" y="42" width="34" height="36" fill="#fff" stroke="#4a1a6b"/><text x="530.0" y="65.0" text-anchor="middle" fill="#1d1038">5</text><rect x="345" y="222" width="34" height="36" fill="#fff" stroke="#4a1a6b"/><text x="362.0" y="245.0" text-anchor="middle" fill="#1d1038">6</text><rect x="387" y="222" width="34" height="36" fill="#fff" stroke="#4a1a6b"/><text x="404.0" y="245.0" text-anchor="middle" fill="#1d1038">7</text><rect x="429" y="222" width="34" height="36" fill="#fff" stroke="#4a1a6b"/><text x="446.0" y="245.0" text-anchor="middle" fill="#1d1038">8</text><text x="345" y="28">Antenne de 5 postes</text><text x="345" y="208">Antenne de 3 postes</text></svg><figcaption>Schéma simplifié du réseau. Chaque poste de transformation regroupe sept onduleurs de 330 kVA et un transformateur de 2 000 kVA, de 400 V à 20 kV.</figcaption></figure>
+    </div>
+    <div class="pair">
+      <div><h3>Réseau électrique de bord d’un avion</h3>
+        <p class="meta">En trinôme · Juin 2026 · Simulation PLECS</p>
+        <p>Les avions plus électriques ont besoin d’un réseau de bord stable. Nous en avons simulé un : un alternateur à 12 000 tr/min, un redresseur et un filtre qui alimentent un bus continu de 270 V, puis une batterie avec un hacheur bidirectionnel.</p>
+        <ul>
+          <li><strong>Filtre :</strong> l’ondulation de 72 V laissée par le redresseur tombe à 0,43 V.</li>
+          <li><strong>Effet secondaire :</strong> le redresseur fait osciller le couple sur l’arbre de l’alternateur de 30 N·m, à 2 400 Hz.</li>
+          <li><strong>Batterie :</strong> elle se charge quand la demande est faible et aide quand elle est forte. La tension du bus chute donc 40 % moins.</li>
+        </ul>
+        <p class="report"><a href="../reports/aircraft-power-network.pdf" aria-label="Lire le rapport : Réseau électrique de bord d’un avion (PDF)">Lire le rapport (PDF)</a></p></div>
+      <figure><svg class="chart" viewBox="0 0 560 352" role="img" aria-label="Tension du bus en fonction du courant de charge : sans batterie, elle passe de 294 V à 241 V ; avec batterie, seulement de 284 V à 252 V"><path d="M60 300H543" stroke="#dcd6e6"/><text x="50" y="305" text-anchor="end">230</text><path d="M60 262.3H543" stroke="#dcd6e6"/><text x="50" y="267.3" text-anchor="end">240</text><path d="M60 224.6H543" stroke="#dcd6e6"/><text x="50" y="229.6" text-anchor="end">250</text><path d="M60 186.9H543" stroke="#dcd6e6"/><text x="50" y="191.9" text-anchor="end">260</text><path d="M60 149.2H543" stroke="#dcd6e6"/><text x="50" y="154.2" text-anchor="end">270</text><path d="M60 111.5H543" stroke="#dcd6e6"/><text x="50" y="116.5" text-anchor="end">280</text><path d="M60 73.8H543" stroke="#dcd6e6"/><text x="50" y="78.8" text-anchor="end">290</text><path d="M60 36.1H543" stroke="#dcd6e6"/><text x="50" y="41.1" text-anchor="end">300</text><text x="60" y="322" text-anchor="middle">0</text><text x="138" y="322" text-anchor="middle">100</text><text x="216" y="322" text-anchor="middle">200</text><text x="294" y="322" text-anchor="middle">300</text><text x="372" y="322" text-anchor="middle">400</text><text x="450" y="322" text-anchor="middle">500</text><text x="528" y="322" text-anchor="middle">600</text><path d="M99.0 60.6 L138.0 79.1 L216.0 115.6 L372.0 188.8 L528.0 260.0" fill="none" stroke="#c2410c" stroke-width="2.5"/><circle cx="99.0" cy="60.6" r="4.5" fill="#c2410c"/><circle cx="138.0" cy="79.1" r="4.5" fill="#c2410c"/><circle cx="216.0" cy="115.6" r="4.5" fill="#c2410c"/><circle cx="372.0" cy="188.8" r="4.5" fill="#c2410c"/><circle cx="528.0" cy="260.0" r="4.5" fill="#c2410c"/><text x="420" y="262" text-anchor="end" style="fill:#c2410c;font-weight:600">Sans batterie</text><path d="M99.0 95.7 L138.0 107.0 L216.0 128.8 L372.0 173.0 L528.0 217.1" fill="none" stroke="#4a1a6b" stroke-width="2.5"/><circle cx="99.0" cy="95.7" r="4.5" fill="#4a1a6b"/><circle cx="138.0" cy="107.0" r="4.5" fill="#4a1a6b"/><circle cx="216.0" cy="128.8" r="4.5" fill="#4a1a6b"/><circle cx="372.0" cy="173.0" r="4.5" fill="#4a1a6b"/><circle cx="528.0" cy="217.1" r="4.5" fill="#4a1a6b"/><text x="540" y="180" text-anchor="end" style="fill:#4a1a6b;font-weight:600">Avec batterie</text><text x="60" y="16">Tension du bus (V)</text><text x="543" y="346" text-anchor="end">Courant de charge (A)</text></svg><figcaption>Tension moyenne du bus en simulation. Plus la droite est plate, plus le réseau est stable.</figcaption></figure>
+    </div>
+  </section>
+  <section class="part" id="mechatronics">
+    <h2>Mécatronique et systèmes embarqués</h2>
+    <div class="pair">
+      <div><h3>Pilotage du robot BoB</h3>
+        <p class="meta">Deux projets, en binôme · C, processeur Nios II sur FPGA</p>
+        <p>BoB a quatre moteurs à courant continu, trois capteurs de ligne, trois capteurs de distance à ultrasons et un joystick. J’ai travaillé dessus deux fois.</p>
+        <h4>Partie 1 : le faire rouler (janvier 2026)</h4>
+        <p>Nous sommes partis du matériel. Nous avons établi la logique qui donne à chaque organe sa propre adresse mémoire, nous l’avons vérifiée à l’oscilloscope, puis nous avons écrit les fonctions en C de chaque organe et les avons réunies en trois modes :</p>
+        <ul>
+          <li>suivre le joystick et s’arrêter quand on le relâche ;</li>
+          <li>suivre le joystick et garder la dernière commande ;</li>
+          <li>suivre une ligne noire sans pilote.</li>
+        </ul>
+        <p>Dans les trois modes, le robot s’arrête si un obstacle est à moins de 30 cm. Son point faible était les virages serrés, où il pouvait perdre la ligne.</p>
+        <p class="report"><a href="../reports/bob-robot-part-1.pdf" aria-label="Lire le rapport : Pilotage du robot BoB, partie 1 (PDF)">Lire le rapport, partie 1 (PDF)</a></p>
+        <h4>Partie 2 : le faire réagir plus vite (2026–2027)</h4>
+        <p>Nous avons ensuite comparé trois façons de programmer le même comportement. Pour la troisième, nous avons aussi conçu de la logique dans le FPGA : une machine à quatre états qui détecte chaque changement d’un capteur et déclenche une interruption.</p>
+        <p>Notre conclusion est de combiner deux méthodes : des événements pour la sécurité et le joystick, et un timer lent pour voir quand la ligne est perdue.</p>
+        <p class="report"><a href="../reports/bob-robot-part-2.pdf" aria-label="Lire le rapport : Pilotage du robot BoB, partie 2 (PDF)">Lire le rapport, partie 2 (PDF)</a></p></div>
+      <div><img src="../img/bob-robot.jpg" width="900" height="675" alt="Le robot BoB vu de dessus : une carte électronique entre quatre roues" loading="lazy" style="margin-bottom:1.8rem;width:100%"><div class="scroll"><table><caption>Partie 2 : ce que nous avons appris des trois versions</caption>
+        <thead><tr><th scope="col">Méthode</th><th scope="col">Temps de réaction</th><th scope="col">Limite principale</th></tr></thead>
+        <tbody><tr><th scope="row">Scrutation</th><td>Un tour de boucle complet</td><td>Une tâche lente retarde tout, même l’arrêt d’urgence</td></tr>
+        <tr><th scope="row">Interruptions périodiques</th><td>Une période du timer</td><td>Il faut des priorités et des données partagées protégées</td></tr>
+        <tr><th scope="row">Interruptions sur événement</th><td>Quelques microsecondes après l’événement</td><td>Plus de logique dans le FPGA, et aucune réaction si rien ne change</td></tr></tbody></table></div></div>
+    </div>
+    <div class="pair">
+      <div><h3>Asservissement en position d’un papillon motorisé</h3>
+        <p class="meta">En trinôme · Décembre 2026 · Banc d’essai et oscilloscope</p>
+        <p>Dans une voiture moderne, la pédale d’accélérateur envoie un signal et un petit moteur à courant continu ouvre le papillon. Nous avons mesuré la réponse du papillon, nous l’avons modélisée (méthode de Broïda : constante de temps de 176 ms, retard de 29 ms), puis nous avons réalisé des correcteurs analogiques P, PI et PID.</p>
+        <ul>
+          <li>Le correcteur proportionnel laisse une erreur, à cause du ressort de rappel. L’action intégrale la supprime.</li>
+          <li>L’action dérivée apporte peu de rapidité ici et rend la commande très bruitée. Nous avons dimensionné un filtre pour corriger ce défaut, mais nous n’avons pas eu le temps de le tester.</li>
+        </ul>
+        <p class="report"><a href="../reports/throttle-control.pdf" aria-label="Lire le rapport : Asservissement en position d’un papillon motorisé (PDF)">Lire le rapport (PDF)</a></p></div>
+      <div class="duo2"><figure><img src="../img/throttle-position.jpg" width="662" height="330" alt="Écran d’oscilloscope : la position suit de près la consigne en créneaux" loading="lazy"><figcaption>PID : la position (en bleu) suit la consigne (en jaune).</figcaption></figure>
+        <figure><img src="../img/throttle-command.jpg" width="662" height="330" alt="Écran d’oscilloscope : le signal de commande est couvert de bruit" loading="lazy"><figcaption>La commande (en bleu) est très bruitée sans filtre.</figcaption></figure></div>
+    </div>
+  </section>
+  <section class="part" id="other">
+    <h2>Autres travaux</h2>
+    <ul class="also">
+      <li><strong>Puissance :</strong> commande en courant d’un chargeur de batterie.</li>
+      <li><strong>Automatique :</strong> asservissement en position d’une machine à courant continu, commande numérique et identification d’un système inconnu.</li>
+      <li><strong>Physique :</strong> localisation de défauts dans des câbles coaxiaux et modélisation de transistors pour la simulation de circuits.</li>
+      <li><strong>Machines :</strong> dimensionnement de machines synchrones, asynchrones et à courant continu.</li>
+    </ul>
+  </section>
+  <section class="part" id="tipe">
+    <h2>Avant l’ENSEEIHT</h2>
+    <div class="pair">
+      <div><h3>Comment garder un panneau solaire au frais ? (TIPE)</h3>
+        <p>Les panneaux solaires perdent en rendement quand ils chauffent. J’ai comparé trois panneaux identiques, un posé au sol, un légèrement surélevé et un ventilé, et j’ai confirmé que <strong>le rendement baisse quand la température augmente</strong>. J’ai ensuite modélisé en Python l’effet de la hauteur au-dessus du toit et de la vitesse du vent sur la température du panneau.</p>
+        <div class="actions" style="margin-top:1.2rem"><a class="btn full" href="https://drive.google.com/file/d/1LermDFl8ZxeosldSU5EAEhcn0OufDp1E/view?usp=sharing" aria-label="Ouvrir le diaporama : Comment garder un panneau solaire au frais ? (PDF)">Ouvrir le diaporama (PDF)</a></div>
+        <p class="meta">Sur Google Drive</p></div>
+      <div class="duo"><img src="../img/panels.jpg" width="1200" height="470" alt="Trois panneaux solaires sur une planche en bois : un à plat, un légèrement surélevé, un surélevé au-dessus de ventilateurs" loading="lazy" style="object-position:20% 50%"><img src="../img/model.jpg" width="840" height="514" alt="Graphique de la température du panneau selon la hauteur en mètres et la vitesse du vent en mètres par seconde" loading="lazy" style="object-fit:contain"></div>
+    </div>
+  </section>
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      <h2>Travaillons ensemble</h2>
+      <p>Construisons quelque chose de bien ensemble.</p>
+      <p><a href="mailto:eloi.vermillard@gmail.com">eloi.vermillard@gmail.com</a><br><a href="https://www.linkedin.com/in/eloivermillard/">linkedin.com/in/eloivermillard</a></p>
+    </div>
+    <small>© Eloi Vermillard. Tous droits réservés</small>
+  </div>
+</footer>
+</body>
+</html>

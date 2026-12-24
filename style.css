@@ -18,10 +18,15 @@ header{position:sticky;top:0;z-index:5;background:#fffffff2;border-bottom:1px so
 header .wrap{display:flex;flex-wrap:wrap;gap:.2rem 1.8rem;align-items:center;padding-block:.85rem}
 header a{color:var(--ink);text-decoration:none;padding:.25rem 0}
 header .name{font-weight:650;margin-right:auto}
+header .lang{order:1}
 nav{display:flex;flex-wrap:wrap;gap:.2rem 1.5rem}
 nav a{border-bottom:2px solid transparent}
 nav a:hover{border-color:var(--line)}
 nav a[aria-current]{border-color:var(--hot)}
+.lang{display:flex;border:1px solid var(--ink);font-size:.9rem;font-weight:600}
+.lang>*{padding:.2rem .6rem;line-height:1.4}
+.lang a:hover{background:var(--tint)}
+.lang [aria-current]{background:var(--ink);color:#fff}
 .hero{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(2rem,6vw,5rem);align-items:center;padding-block:clamp(2.5rem,6vw,5rem)}
 .hero img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 60%}
 .lead{font-size:1.25rem;color:var(--soft);margin-top:1rem}
@@ -95,7 +100,7 @@ table{border-collapse:collapse;width:100%;font-size:1rem;line-height:1.45}
 caption{text-align:left;color:var(--soft);font-size:.92rem;padding-bottom:.6rem}
 th,td{text-align:left;vertical-align:top;padding:.7rem .9rem .7rem 0;border-bottom:1px solid var(--line)}
 thead th{border-bottom:2px solid var(--ink)}
-.num th+th,.num td{text-align:right;padding:.7rem .2rem .7rem .8rem;font-variant-numeric:tabular-nums}
+.num th+th,.num td{white-space:nowrap;text-align:right;padding:.7rem .2rem .7rem .8rem;font-variant-numeric:tabular-nums}
 .doors.four{grid-template-columns:repeat(4,1fr)}
 .doors h2{font-size:1.3rem;letter-spacing:-.01em}
 .career .pair h2{font-size:1.5rem;letter-spacing:-.015em}
@@ -115,8 +120,7 @@ thead th{border-bottom:2px solid var(--ink)}
  .strip{grid-template-columns:1fr 1fr}.strip img:last-child{grid-column:span 2}.strip img{height:52vw}
  header{position:static}
  header .wrap{gap:0 1.1rem}
- header .name{width:100%}
- nav{gap:.2rem 1.1rem}
+ nav{gap:.2rem 1.1rem;order:2;width:100%}
  html{scroll-padding-top:1rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
