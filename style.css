@@ -56,6 +56,7 @@ section.part{border-top:1px solid var(--line);padding-block:clamp(2.5rem,6vw,4.5
 .wide{width:100%}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
 .duo img{width:100%;aspect-ratio:8/5;object-fit:cover}
+.study .square img{aspect-ratio:1}
 .pair ul{margin:.8rem 0 0;padding-left:1.1rem}
 .pair li{margin:.35rem 0}
 .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem}
