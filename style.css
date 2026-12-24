@@ -66,6 +66,9 @@ section.part{border-top:1px solid var(--line);padding-block:clamp(2.5rem,6vw,4.5
 .study .square img{aspect-ratio:1}
 .pair ul{margin:.8rem 0 0;padding-left:1.1rem}
 .pair li{margin:.35rem 0}
+.jobs h3{margin-top:1.6rem}
+.jobs h2+h3{margin-top:1.2rem}
+.sheets{border-top:1px solid var(--line);padding-block:clamp(2.5rem,6vw,4.5rem)}
 .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem}
 .gallery button{padding:0;border:0;background:var(--tint);cursor:zoom-in;aspect-ratio:3/4;overflow:hidden}
 .gallery .w{grid-column:span 2;aspect-ratio:auto;min-height:0;position:relative}
