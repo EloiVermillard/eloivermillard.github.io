@@ -53,6 +53,8 @@ section.part{border-top:1px solid var(--line);padding-block:clamp(2.5rem,6vw,4.5
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:start}
 .pair+.pair,.gallery+.pair,.pair+.gallery,.wide+.pair{margin-top:clamp(2rem,5vw,3.5rem)}
 .pair figure img{width:100%}
+#engineering .pair+.pair{margin-top:clamp(3rem,6vw,4.5rem);padding-top:clamp(3rem,6vw,4.5rem);border-top:1px solid var(--line)}
+#engineering .part{border-top:2px solid var(--ink);padding-block:clamp(3rem,7vw,5.5rem)}
 .wide{width:100%}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
 .duo img{width:100%;aspect-ratio:8/5;object-fit:cover}
