@@ -103,6 +103,14 @@ thead th{border-bottom:2px solid var(--ink)}
 .career .pair h2{font-size:1.5rem;letter-spacing:-.015em}
 .also{margin:0;padding-left:1.1rem;max-width:72ch}
 .also li{margin:.5rem 0}
+.lock{margin-top:1.2rem;max-width:26rem}
+.lock label{display:block;font-weight:600;margin-bottom:.4rem}
+.lock .row{display:flex;gap:.6rem}
+.lock input{flex:1;min-width:0;font:inherit;color:inherit;padding:.65rem .8rem;border:1.5px solid var(--ink);border-radius:0;background:#fff}
+.lock button{font:inherit;font-weight:600;cursor:pointer;border-radius:0}
+.lock button:disabled{opacity:.6;cursor:wait}
+.lock .error{color:var(--hot);margin-top:.5rem}
+.lock .error:empty{display:none}
 @media(max-width:760px){
  .doors h2{font-size:1.3rem;letter-spacing:-.01em}
 .career .pair h2{font-size:1.5rem;letter-spacing:-.015em}
